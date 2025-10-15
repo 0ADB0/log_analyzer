@@ -1,0 +1,2 @@
+ERROR: Database connection failed. Service stopped.
+ERROR: Failed password attempt. User: 'root', IP: 203.0.113.55
